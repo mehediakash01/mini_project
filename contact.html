@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact [Your Name] about a project, collaboration, or shared interest.">
+  <title>Contact | [Your Name]</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">[Your Name]</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading">
+      <p class="eyebrow">Have an idea or question?</p>
+      <h1>Let’s talk.</h1>
+      <p>Fill in the form below. This sample form runs in your browser and does not send or store submissions.</p>
+    </section>
+
+    <section class="content-section form-section">
+      <form class="contact-form" action="#" method="get" onsubmit="event.preventDefault(); alert('Thanks for reaching out! This demo form does not send messages.');">
+        <div class="form-field">
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email Address <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message or feedback <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <div class="choice-list">
+            <label><input type="checkbox" name="interests" value="web-design"> Web Design</label>
+            <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+            <label><input type="checkbox" name="interests" value="database"> Database</label>
+            <label><input type="checkbox" name="interests" value="photography"> Photography</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred Contact Method</legend>
+          <div class="choice-list">
+            <label><input type="radio" name="contact-method" value="email" checked> Email</label>
+            <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+            <label><input type="radio" name="contact-method" value="linkedin"> LinkedIn</label>
+          </div>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="department">Department or course</label>
+          <select id="department" name="department">
+            <option value="">Choose an option</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="information-technology">Information Technology</option>
+            <option value="business">Business Studies</option>
+          </select>
+        </div>
+
+        <div class="button-row form-actions">
+          <button class="button" type="submit">Submit</button>
+          <button class="button button-secondary" type="reset">Reset</button>
+          <button class="button button-quiet" type="button" onclick="alert('Thanks for visiting my portfolio!')">Show alert</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 [Your Name]. Built with care.</p>
+  </footer>
+</body>
+</html>
