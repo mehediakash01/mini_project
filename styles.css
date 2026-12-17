@@ -392,6 +392,15 @@ tbody tr:nth-child(even) {
   color: var(--muted);
 }
 
+.project-tech {
+  padding-top: 0.6rem;
+  font-size: 0.88rem;
+}
+
+.project-tech strong {
+  color: var(--ink);
+}
+
 .form-section {
   max-width: 780px;
 }
